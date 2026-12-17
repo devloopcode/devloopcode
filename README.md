@@ -27,20 +27,6 @@ const dev = {
 - 🎯 Looking for a **PFE internship in Data Science / ML**
 - 📫 Reach me at **medidbenouakrim@gmail.com**
 
----
-
-### 🚀 Featured projects
-
-<!-- Replace with your real projects: name, link, one line on the problem, the stack, and a result with a number if possible -->
-
-| Project | What it does | Stack |
-|---|---|---|
-| [**Project 1**](https://github.com/devloopcode/REPO) | Short description of the problem and the result (e.g. "F1 = 0.87 on …") | Python · scikit-learn · Pandas |
-| [**Project 2**](https://github.com/devloopcode/REPO) | ML model served through an API and a web dashboard | PyTorch · FastAPI · Next.js · Docker |
-| [**Project 3**](https://github.com/devloopcode/REPO) | Full stack app deployed on the cloud | NestJS · PostgreSQL · AWS |
-
----
-
 ### 🔗 Connect with me
 
 <p align="left">
